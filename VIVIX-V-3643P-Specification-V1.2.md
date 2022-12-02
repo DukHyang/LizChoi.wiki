@@ -130,54 +130,114 @@ Item | Description
 :--- | :---
 __Dimensions(HxWxD)__ | 400㎜ x 470㎜ x 17㎜
 __Corner Curvature__ | R3.0
+<br>
+
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>| <li>The tolerance of detector thickness is 0㎜ ~ +2.0㎜.</li>|
+--|:--|
+<br>
 
 ### Functions
-
+![](https://github.com/DukHyang/LizChoi/blob/main/3643P%20Functions-detector.JPG)
 
 　 | Name | Description
 :---| :--- | :---
-__A__ | __Equipotential Terminal__ | Equipotential Terminal
-__B__ | __DC Power Connector__ | DC + 24V input
-__C__ | __Generator Interface Connector__ | D-SUB 9-pin, Female
-__D__ | __LAN Port__ | <li>Gigabit Ethernet port (1000BASE-T</li><li>Communication between detector and PC</li>
-__E__ | __Status Indicator [POWER]__ | Power on/off status (Light green)
-__F__ | __Status Indicator [STATUS]__ | Standby status (Orange)
-__G__ | __Status Indicator [EXP_OK]__ | Detector communication and transmission status (Blinking blue)
+__A__ | __AP ON /OFF Button__ | Turns on/off the AP mode.
+__B__ | __Status indicator (LED)__ | AP mode LED: Displays the AP mode on/off status <li> DATA LED (blue): Indicates data communication and transmission status </li> <li> POWER LED (Green, Orange): Power on/off and detector status display </li> <li> BATTERY LED: Battery status display </li>
+__C__ | __Power button__ | Detector power button
+__D__ | __Handle holder__ | Fix/Release holder of the handle.
+__E__ | __Antenna for wireless LAN__ | Antennas for wireless communication (3EA)
+__F__ | __Tether interface connector__ | Used for tightening the tether interface cable. <li> Used for wired connection between a detector and **SCU**. </li>
+__G__ | __Tether interface holder__ | Fix/Releas holder of the tether interface cable.
+__H__ | __Battery Cover__ | Cover of a battery pack.
 
 <br>
 
-### Use Environment
+## Battery Pack
+### Specifications
+Item | Specifications
+:-- | :--
+__Model__ | FXRB-03A
+__Type__ | Lithium Ion
+__Rated Power Supply__ | Output: DC +7.6V
+__Capacity__ | 3,100mAh
+__Number of Cell__ | 2S1P (2 Series 1 Parallel)
+__Cycle Life__ | Approx. 500 times (Fully charged/Discharged completely, 1cycle)
+__Dimension (H × W × D)__ | 160.0㎜ × 61.8㎜ × 5.7㎜
+__Weight__ | 115g
 
-Item | Operation | Storage & Transportation
+<br>
+
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li>The battery operation time increases under the sleep mode depending on the operational condition and environment.</li>|
+--|:--|
+<br>
+### Drawing Sheet
+![](https://github.com/DukHyang/LizChoi/blob/main/3643P%20Drawing%20Sheet-Battery.jpg)
+
+## Battery Charger 
+### FXRC-02A
+__Specifications__<br>
+Item | Specifications
+:-- | :--
+__Model__ | FXRC-02A
+__Type__ | Lithium Ion
+__Simultaneous Charging__ | 2 battery packs
+__Charging time__ | 2.5 hours
+__Rated power supply__ | DC +24V, 2A Max.
+__Dimension (H × W × D)__ | 192.0㎜ × 101.0㎜ × 26.0㎜
+__Weight__ | 0.8kg
+
+__Drawing Sheet__
+![](https://github.com/DukHyang/LizChoi/blob/main/3643P%20Drawing%20Sheet-Battery%20Charger.jpg)
+
+　 | Name | Description
 :---| :--- | :---
-__Temperature__ | +10&nbsp;~&nbsp;+35℃ | -15&nbsp;~&nbsp;+55℃
-__Humidity__ | 30%&nbsp;~&nbsp;85%&nbsp;(Non-condensing) | 10%&nbsp;~&nbsp;90%&nbsp;(Non-condensing)
-__Atmospheric Pressure__ | 70&nbsp;~&nbsp;106kPa | 50&nbsp;~&nbsp;106kPa
-__Shock__ | 20G | 25G
-__Vibration__ | 2G | 5G
+__1__ | __Top / Bottom LED__ | Indicates the position and status of a battery being charged.
+__2__ | __Power input port__ | Supplies electric power by connecting a power adapter to the battery charger.
 
 # Performance
-## FXRD-1751SB&nbsp;(Gadox)
+## VXTD-3643FAW&nbsp;(Csl)
 <li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard </li>
 <li>The typical values are for reference only. </li>
-<li> Method: Set 17” x 17” area as a unit size, define top/middle/bottom position, then measure performance for each position.<br>&nbsp;&nbsp;&nbsp;&nbsp; X-ray beam should be perpendicular to the surface of detector.</li><br><br>
+<li>It may be changed without notice (not confirmed yet).</li><br><br>
 
 
 Parameter | Unit | Minimum | Typical | Maximum
 :--- | :--- | :--- | :--- | :--- |
 __Dark Noise__ | cts | - | 4 | 5
-__Offset&nbsp;(Black image)__ | cts | 1500 | - | 3500
-__Sensitivity at G=1__ | cts/uGy | 400 | 500 | 550
-__Quantum Limited Dose__ | uGy | - | - | 0.3
-__Max.Exposure Level__ | uGy | 110 | - | -
-__Dynamic Range__ | a.u | 400 | - | -
-__MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 81<br>56<br>22<br>9 | 83<br>58<br>24<br>10 | -<br>-<br>-<br>-
-__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 29<br>22<br>11<br>4 | 33<br>26<br>15<br>6 | -<br>-<br>-<br>-
+__Offset&nbsp;(Black image)__ | cts | 1500 | - | 3100
+__Sensitivity at G=1__ | cts/uGy | 550 | 600 | 650
+__Quantum Limited Dose__ | uGy | - | - | 0.2
+__Signal to Noise Ratio__ | dB | 17 | - | - 
+__Max.Exposure Level__ | uGy | 90 | - | -
+__Dynamic Range__ | a.u | 450 | - | -
+__MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 87<br>68<br>36<br>19 | 90<br>72<br>40<br>22 | -<br>-<br>-<br>-
+__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 52<br>47<br>34<br>22 | 55<br>50<br>40<br>26 | -<br>-<br>-<br>-
 
 
 <br>
 
-<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+--|:--|
+<br>
+## VXTD-3643FBW&nbsp;/&nbsp;VXTD-3643FCW&nbsp;(GOS)
+<li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard </li>
+<li>The typical values are for reference only. </li>
+<li>It may be changed without notice (not confirmed yet).</li><br><br>
+
+:--- | :--- | :--- | :--- | :--- |
+__Dark Noise__ | cts | - | 4 | 5
+__Offset&nbsp;(Black image)__ | cts | 2500 | - | 3100
+__Sensitivity at G=1__ | cts/uGy | 240 | 270 | 300
+__Quantum Limited Dose__ | uGy | - | - | 0.3
+__Signal to Noise Ratio__ | dB | 15 | - | - 
+__Max.Exposure Level__ | uGy | 190 | - | -
+__Dynamic Range__ | a.u | 633 | - | -
+__MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 83<br>63<br>33<br>14 | 86<br>66<br>36<br>16 | -<br>-<br>-<br>-
+__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 22<br>18<br>14<br>6 | 24<br>20<br>16<br>8 | -<br>-<br>-<br>-
+
+<br>
+
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
 --|:--|
 <br>
 
@@ -198,47 +258,48 @@ __Line Defect__ | Defects occur horizontal direction from left ro right, or vert
 
 ## Defect Allowance
 
-Item | Unit | Value
+Item | Unit | Maxumum
 :--- | :--- | :---
-__Total number of pixel defects__ | cts | Max. 150,000 pixels
-__Number of line defects__ | cts | Max. 30 lines
+__Total number of pixel defects__ | cts | 20,000 pixels
+__Number of line defects__ | cts | 5 lines
 __Number of normal lines between two bad lines__ | cts | Min. 3 lines
 
 
 # Regulatory Information
-## Medical Equipment Classification
-Item | 　
+## 5.1	Diagnostic Equipment Classification
+Item | Description　
 :--- | :---
-__Type of protection against electrical shock__ | Class I
-__Degree of protection against electrical shock__ | Operator accessible
-__Degree of protection against ingress of water__ | IPX0
+__Type of protection against electrical shock__ | Class Ⅰ equipment Internally powered
+__Degree of protection against water and dust__ | IP67 (Degrees of protection againt ingress of water and dust provided by enclosure)
 __Operation mode__ | Continuous operation
-__Flammable anesthetics__ | Do not combine with air, oxygen, or nitrous oxide.
-
+__Flammable anesthetics__ | NOT suitable for use in the presence of a flammable anesthetic mixture with air or with oxygen or nitrous oxide.
 <br>
 
 ## Product Safety Standard
-__U.S.A&nbsp;/&nbsp;Canada__<br>
+
+_South&nbsp;Korea__ <br>
+Item | 　
+:--- | :---
+__Electromagnetic Compatibility__ | National Radio Research Commission Notice 2016-26 (December 19, 2016)
+Article 15 Electromagnetic Compatibility Criteria of Multimedia Equipment.
+<br>
+
+
+__International__<br>
 
 Item | 　
 :--- | :---
-__IEC 60601-1:2012 (ed. 3.1)__ | Medical electrical equipment- Part 1: General requirements for safety.
-__UL 60601-1 (ed. 3.1)__ | -
-__CAN/CSA-C22.2 NO. 60601-1:14__ | Medical electrical equipment –Part 1: General requirements for basic safety and essential performance.
-__IEC 60601-1-2:2014 (ed.4)__ | Medical electrical equipment-Part 1-2: Collateral standard: Electromagnetic compatibility.
-__IEC 62304:2006__ | Medical device software-software life cycle processes.
-__IEC 62366__ | Medical device – Part 1: Application of usability engineering to medical devices.
-__ISO 14971:2012__ | Medical Device- Application of risk management to medical devices.
+__EN 55032:2015__ | Electromagnetic Compatibility of Multimedia Equipment
+__CISPR 32:2015__ | Electromagnetic compatibility of multimedia equipment - Emission requirements
+__EN 55024:2010__ | Information technology equipment - Immunity characteristics - Limits and methods of measurement
+__CISPR 24:2015__ | Information technology equipment - Immunity characteristics - Limits and methods of measurement
+__EN IEC 60950-1:2013__ | Information technology equipment - Safety - Part 1: General requirements
 
 <br>
 
-__European Union__<br>
-
-Item | 　
+## Radio&nbsp;Frequency&nbsp;Complicance&nbsp;Information
+Country | Item 　
 :--- | :---
-__MDD (Medical Device Directive)__ | (93/42/EEC as amended by 2007/47/EC) Medical Device Directive.
-__EN ISO 13485:2012__ | Medical devices – Quality Management systems – Requirements for regulatory purposes
-__IEC 60601-1: 2012(ed.3.1)__ | Medical electrical equipment- Part1: General requirements for safety.
-__IEC 60601-1-2:2014 (ed.4)__ | Medical electrical equipment-Part 1-2: Collateral standard: Electromagnetic compatibility- Requirements and tests.
-__IEC 62304:2006__ | Medical device software-software life cycle processes.
-__ISO 14971:2012__ | Medical Device- Application of risk management to medical devices.
+__U.S.A__ | <li>FCC Part 15.107(b) / Part 15.109(b)</li> <li>FCC Part 15 Subpart E 15.407</li> <li>FCC Part 15 Subpart C 15.247</li>
+__European Union__ | <li>ETSI EN 301 489-1 V1.9.2:2011 (EMC)</li> <li>ETSI EN 301 489-17 V2.2.1:2012 (EMC)</li> <li>EN 300 328 V.1.8.1; EN 301 893 V1.7.1 (RF)</li>
+__South Korea__ | <li>KN 301 489-1</li> <li>KN 301 489-177</li> 
