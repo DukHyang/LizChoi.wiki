@@ -26,23 +26,24 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.1 [Specifications](###Specifications)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.2 [Drawing Sheet](###Drawing-Sheet)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.3 [Functions](###Functions)<br>
-
-&nbsp;&nbsp;2.2 [Battery Pack](##Battery Pack)<br>
+&nbsp;&nbsp;2.2 [Battery Pack](##Battery-Pack)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.1 [Specifications](###Specifications)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.2 [Drawing Sheet](###Drawing-Sheet)<br>
-&nbsp;&nbsp;2.3 [Battery Charger](##Battery Charger)<br>
+&nbsp;&nbsp;2.3 [Battery Charger](##Battery-Charger)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2.3.1 [FXRC-02A](###FXRC-02A)<br>
 <br>
 **3. [Performance](#Performance)**<br>
 &nbsp;&nbsp;3.1 [VXTD-3643FAW (Csl)](##VXTD'-'3643FAW-(Csl))<br>
+&nbsp;&nbsp;3.2 [VXTD-3643FBW / VXTD-3643FCW (GOS)](##VXTD'-'3643FBW-/-VXTD'-'3643FCW-(GOS))<br>
 <br>
 **4. [Defect](#Defect)**<br>
 &nbsp;&nbsp;4.1 [Defect Type](##Defect-Type)<br>
 &nbsp;&nbsp;4.2 [Defect Allowance](##Defect-Allowance)<br>
 <br>
 **5. [Regulatory Information](#Regulatory-Information)**<br>
-&nbsp;&nbsp;5.1 [Medical Equipment Classification](##Medical-Equipment-Classification)<br>
+&nbsp;&nbsp;5.1 [Diagnostic Equipment Classification](##Diagnostic-Equipment-Classification)<br>
 &nbsp;&nbsp;5.2 [Product Safety Standard](##Product-Safety-Standard)<br>
+&nbsp;&nbsp;5.3 [Radio Frequency Complicance Information](##Radio-Frequency-Complicance-Information)<br>
 
 ***
 
@@ -50,11 +51,9 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 
 # Information
 ## Document Guide
-This specifications guide is made for the service engineers who install and diagnose __VIVIX-S 1751S__ detector made by Vieworks. The field engineers in each serviced area can improve service quality by understanding various contents of this guide, which are not included in the user manual.
-<br>
-<br>
+<br><br>
 ### Target
-This document is intended for customers who use the __VIVIX-S 1751S__ detector.<br><br>
+This document is intended for customers who use the __VIVIX-S 3643P__ detector.<br><br>
 ### Symbols<br>
 This product should be operated under the safety instructions with the warning or caution symbol in this manual. It is important for you to read and understand the contents to operate the products safely.<br><br>
 __Caution and Warning__<br>
@@ -75,9 +74,9 @@ Words in bold indicate products terms, or the sentences which are needed to tran
 
 | Ver. | Date | Description 
 --- | --- | ---
-__1.0__ | 2020-02-24 | Initial Release
-__1.1__ | 2020-11-12 | <li> Added the production plant address </li>
-__1.2__ | 2020-12-29 | <li> Changed the production plant address </li>
+__1.0__ | 2019-04-05 | Initial Release
+__1.1__ | 2020-12-02 | Added the production plant address
+__1.2__ | 2020-12-30 | Changed the production plant address 
 
 <br>
 
@@ -96,48 +95,44 @@ __E-mail__ | [CustomerSupport@vieworks.com](mailto:CustomerSupport@vieworks.com)
 ### Specification<br>
 | Item | Specifications|
 :--- | :--- 
-__Model__ |FXRD-1751SB (Gadox)
-__Image Sensor__ | TFT: a-Si (Amorphous Silicon)
-__X-ray Scintillator type__ | Gd2O2S:Tb (Gadolinium Oxysulfide)
-__Pixel Pitch__ | 0.14㎜ (140 ㎛)
+__Model__ |<li> VXTD-3643FAW (CsI, Wireless) </li> <li> VXTD-3643FBW (Gadox, Wireless) </li> <li> VXTD-3643FCW (Gadox, Wireless, with Additional Shielding) </li>
+__Image Sensor__ | TFT with photodiode
+__X-ray Scintillator type__ | <li> VXTD-3643FAW : Csl: TI (Thallium doped Caesuim Iodide) </li> <li> VXTD-3643FBW / VXTD-3643FCW: Gd2O2S:Tb (Gadolinium oxysulfide) </li>
+__Pixel Pitch__ | 140 ㎛
 __Grayscale__ | 16bit
-__Spatial Resolution__ | Min. 3.5 lp/㎜
+__Field of View__ | 36cm x 43cm (14” x 17”)
+__Active Area (H x V)__ | 358.4㎜ × 430.08㎜
+__Active Array__ | 2560 x 3072 pixels
+__Effective Area from edges__ | 8.0㎜ (bottom), 10㎜ (right edge)
+__Effective Area__ | <li> VXTD-3643FAW: 356.72 x 428.4 mm </li> <li> VXTD-3643FBW: 357.28 x 428.96 mm </li> <li> VXTD-3643FCW: 357.28 x 428.96 mm </li>
+_Effective Array__ | <li> VXTD-3643FAW: 2548x3060 pixels </li> <li> VXTD-3643FBW: 2556x3068 pixels </li> <li> VXTD-3643FCW: 2556x3068 pixels </li>
+__Grayscale__ | 16bit
+__Maximum Exposure Time__ | 180 sec
+__Image Acquisition Time (Wired)__ | 1.5 sec
+__Image Acquisition Time (Wireless)__ | 3 sec
 __Recommended Cycle Time__ | 15 sec.
-__Energy Range__ | 40 to 150kVp
 __X-ray Synchronization Control__ | <li> AED(Auto Exposure Detect)</li><li>DR Trigger(External line trigger)</li>
-__Rated Power Supply__ | DC+24V, Max. 3A&nbsp;(Powered by PCU with a DC power cable)
-__Power Comsumption__ | Max.72W
-__Dimensions (H X W X D)__ | 1357.0mm x 532.0mm x 30.0mm
-__Weight__ | 19.7kg
-__Image Transfer__ | Gigabit Ethernet (1000BASE-T)
-__Data Transmission Rate__ | Max. 1Gbps
-__Scan Model__ | <li>Full Area Scan (17” x 51”)</li><li>Partial Area Scan(17"x17"),(17"x34")<br>&nbsp;&nbsp;-Divided into Top, Middle, Bottom according to the position
-
-
-
-__Values by Field of View__
-Field of View | 17” x 51" | 17" x 34" | 17" x 17" |
-:--- | :--- | :--- | :--- 
-__Active Area (H x V)__ | 430.08㎜ × 1290.24㎜ | 430.08㎜ × 860.16㎜ | 430.08㎜ × 430.08㎜
-__Active Array__ | 3072 x 9216 pixels | 3072 x 6144 pixels | 3072 x 3072 pixels
-__Effective Area (H x V)__ | 428.4㎜ ×1288.0㎜ | 428.4㎜ × 855.4㎜ | 428.4㎜ × 425.6㎜
-__Effective Array__ | 3060 x 9200pixels | 3060 x 6110pixels | 3060 x 3040pixels
-__Panel Overlap Length__ | Max. 52 pixels | Max. 26 pixels | N/A
-__Scintillator Overlap Length__ | Max. 8 pixels | Max. 4 pixels | N/A
-__Pixel value ratio of panel overlapping area__ | 75-120% | 75-120%< | N/A
-__Image Acquisition and Transfer Time__ <br> __(excluding post image processing time)__ | 8 sec. | 8 sec. | 6 sec.
+__Rated Power Supply__ | DC+24V, Max. 3A&nbsp;(Powered by PCU with a DC power cable) <li> Wired: Powered by SCU with a tether interface cable. </li> <li> Wireless: Powered by a battery pack (3,100 ㎃h x 2) </li>
+__Power Comsumption__ | Max.19.2W
+__Operating Time__ | 8 hours (when image is acquired), 9 hours (standby)
+__Dimensions (H X W X D)__ | 400㎜ x 470㎜ x 17㎜
+__Weight (including battery packs)__ | <li> VXTD-3643FAW / VXTD-3643FBW: 4.2 kg </li> <li> VXTD-3643FCW : 5.4 kg </li>
+__Image Transfer__ | <li> Wired: Gigabit Ethernet (1000BASE-T) via PoE (Power over Ethernet) </li> <li> Wireless: IEEE802.11n/ac (2.4GHz/5GHz) </li>
+__Data Transmission Rate (Wired)__ | Max. 1Gbps
+__Data Transmission Rate (Wireless)__ | <li> IEEE802.11n: Max. 450Mbps (MIMO 3X3) </li> <li> IEEE802.11ac: Max. 1300Mbps (MIMO 3X3) </li> 
 
 <br>
 
 ### Drawing Sheet
-![](https://github.com/youngji225/yj/blob/main/%EC%BA%A1%EC%B2%98.JPG)<br>
+![](https://github.com/DukHyang/LizChoi/blob/main/3643P%20Drawing%20Sheet-detector.JPG)
 
 Item | Description
 :--- | :---
-__Dimensions(HxWxD)__ | 1357.0㎜ × 532.0㎜ × 30.0㎜ 
+__Dimensions(HxWxD)__ | 400㎜ x 470㎜ x 17㎜
+__Corner Curvature__ | R3.0
 
 ### Functions
-![](https://github.com/youngji225/yj/blob/main/%EC%BA%A1%EC%B2%981.JPG)<br>
+
 
 　 | Name | Description
 :---| :--- | :---
