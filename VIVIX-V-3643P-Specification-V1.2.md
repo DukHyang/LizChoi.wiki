@@ -62,7 +62,7 @@ __Caution and Warning__<br>
 <br>
 
 __Information__<br>
-|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li> This symbol is used for indicating product related references and supplementary information. Users are recommended to read the sentences with this notice carefully.</li>|
+|<img src="https://github.com/DukHyang/LizChoi/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li> This symbol is used for indicating product related references and supplementary information. Users are recommended to read the sentences with this notice carefully.</li>|
 --|:--|
 <br>
 
@@ -170,7 +170,9 @@ __Weight__ | 115g
 |<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li>The battery operation time increases under the sleep mode depending on the operational condition and environment.</li>|
 --|:--|
 <br>
+
 ### Drawing Sheet
+
 ![](https://github.com/DukHyang/LizChoi/blob/main/3643P%20Drawing%20Sheet-Battery.jpg)
 
 ## Battery Charger 
@@ -186,7 +188,8 @@ __Rated power supply__ | DC +24V, 2A Max.
 __Dimension (H × W × D)__ | 192.0㎜ × 101.0㎜ × 26.0㎜
 __Weight__ | 0.8kg
 
-__Drawing Sheet__
+__Drawing Sheet__<br>
+
 ![](https://github.com/DukHyang/LizChoi/blob/main/3643P%20Drawing%20Sheet-Battery%20Charger.jpg)
 
 　 | Name | Description
@@ -214,16 +217,18 @@ __MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/m
 __DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 52<br>47<br>34<br>22 | 55<br>50<br>40<br>26 | -<br>-<br>-<br>-
 
 
-<br>
+<br> <br>
 
-|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+| <img src="https://github.com/DukHyang/LizChoi/blob/main/%EA%B3%B5%EB%B6%80.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$|
 --|:--|
+
 <br>
 ## VXTD-3643FBW&nbsp;/&nbsp;VXTD-3643FCW&nbsp;(GOS)
 <li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard </li>
 <li>The typical values are for reference only. </li>
 <li>It may be changed without notice (not confirmed yet).</li><br><br>
 
+Parameter | Unit | Minimum | Typical | Maximum
 :--- | :--- | :--- | :--- | :--- |
 __Dark Noise__ | cts | - | 4 | 5
 __Offset&nbsp;(Black image)__ | cts | 2500 | - | 3100
@@ -237,7 +242,7 @@ __DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/m
 
 <br>
 
-<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+|<img src="https://github.com/DukHyang/LizChoi/blob/main/%EA%B3%B5%EB%B6%80.png" width="40" height="40"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$|
 --|:--|
 <br>
 
