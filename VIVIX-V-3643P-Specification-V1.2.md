@@ -237,7 +237,7 @@ __DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/m
 
 <br>
 
-|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
 --|:--|
 <br>
 
